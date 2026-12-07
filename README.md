@@ -129,15 +129,13 @@ This reports MAE, RMSE, R² and MAPE, and can also re-aggregate the stored multi
 ## 5. Citation
 
 ```bibtex
-@article{wu2025preba,
-  title   = {PREBA: Surgical Duration Prediction via PCA-Weighted Retrieval-Augmented
-             LLMs and Bayesian Averaging Aggregation},
-  author  = {Wu, Wanyin and Li, Kanxue and Yu, Baosheng and Zhao, Haoyun and
-             Zhan, Yibing and Tao, Dapeng and Jin, Hua},
-  journal = {IEEE Journal of Biomedical and Health Informatics},
-  year    = {2025},
-  note    = {Under review}
-}
+@ARTICLE{11782661,
+  author={Wu, Wanyin and Li, Kanxue and Yu, Baosheng and Zhao, Haoyun and Zhan, Yibing and Tao, Dapeng and Jin, Hua},
+  journal={IEEE Journal of Biomedical and Health Informatics}, 
+  title={PREBA: Surgical Duration Prediction via PCA-Weighted Retrieval-Augmented LLMs and Bayesian Averaging Aggregation}, 
+  year={2026},
+  pages={1-13},
+  doi={10.1109/JBHI.2026.3751112}}
 ```
 
 ## 6. License
